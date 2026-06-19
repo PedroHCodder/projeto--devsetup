@@ -4,6 +4,135 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>DevSetup Equipamentos</title>
+    
+    <style>
+        /* Reset básico e tipografia */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+
+        body {
+            background-color: #f4f6f8;
+            color: #333;
+            line-height: 1.6;
+        }
+
+        /* Cabeçalho */
+        header {
+            background: linear-gradient(135deg, #1e3c72, #2a5298);
+            color: #fff;
+            padding: 2rem 1rem;
+            text-align: center;
+        }
+
+        header h1 {
+            margin-bottom: 1rem;
+            font-size: 2.2rem;
+        }
+
+        /* Navegação */
+        nav ul {
+            list-style: none;
+            display: flex;
+            justify-content: center;
+            gap: 20px;
+            flex-wrap: wrap;
+        }
+
+        nav ul li a {
+            color: #fff;
+            text-decoration: none;
+            font-weight: 500;
+            padding: 0.5rem 1rem;
+            border-radius: 5px;
+            transition: background-color 0.3s ease;
+        }
+
+        nav ul li a:hover {
+            background-color: rgba(255, 255, 255, 0.2);
+        }
+
+        /* Conteúdo Principal */
+        main {
+            max-width: 1000px;
+            margin: 2rem auto;
+            padding: 0 1rem;
+        }
+
+        /* Seções */
+        section {
+            background: #fff;
+            padding: 2rem;
+            border-radius: 10px;
+            margin-bottom: 2rem;
+            box-shadow: 0 4px 6px rgba(0, 0, 0, 0.05);
+        }
+
+        h2 {
+            color: #1e3c72;
+            margin-bottom: 1.5rem;
+            border-bottom: 2px solid #e2e8f0;
+            padding-bottom: 0.5rem;
+        }
+
+        /* Lista de Categorias */
+        #categorias ul {
+            list-style: none;
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 15px;
+        }
+
+        #categorias li {
+            background-color: #eef2f7;
+            padding: 1rem;
+            text-align: center;
+            border-radius: 8px;
+            font-weight: bold;
+            color: #2a5298;
+            transition: transform 0.2s;
+        }
+
+        #categorias li:hover {
+            transform: translateY(-5px);
+            background-color: #dbe2ef;
+        }
+
+        /* Área de Produtos */
+        #produtos {
+            display: flex;
+            flex-direction: column;
+            gap: 20px;
+        }
+
+        #produtos article {
+            border: 1px solid #e2e8f0;
+            border-radius: 8px;
+            padding: 1rem;
+            background: #fafbfc;
+        }
+
+        #produtos h3 {
+            color: #333;
+            margin-bottom: 0.5rem;
+        }
+
+        #produtos img {
+            max-width: 100%;
+            height: auto;
+            border-radius: 5px;
+            margin: 1rem 0;
+            display: block;
+        }
+
+        #produtos p {
+            color: #666;
+            font-size: 0.95rem;
+        }
+    </style>
 </head>
 <body>
 
@@ -27,7 +156,6 @@
         <!-- Seção de Categorias -->
         <section id="categorias">
             <h2>Nossas Categorias</h2>
-
             <ul>
                 <li>Notebooks</li>
                 <li>Periféricos</li>
@@ -42,233 +170,17 @@
 
             <article>
                 <h3>Notebook Gamer i7, RTX 3050, 32GB RAM</h3>
-
-                <img src="https://images.unsplash.com/photo-1626205125050-b3cc9f07d63a?w=500&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8MTV8fG5vdGVib29rJTIwZ2FtZXIlMjBydHglMjAzMDUwfGVufDB8fDB8fHww"
-                     alt="Notebook Gamer com placa RTX 3050">
-
-                <p>
-                    Notebook de alto desempenho ideal para jogos,
-                    programação e edição de vídeos.
-                </p>
+                <img src="https://images.unsplash.com/photo-1626205125050-b3cc9f07d63a?w=500&auto=format&fit=crop&q=60&ixlib=rb-4.1.0" alt="Notebook Gamer com placa RTX 3050">
+                <p>Notebook de alto desempenho ideal para jogos, programação e edição de vídeos.</p>
             </article>
 
             <article>
                 <h3>Monitor UltraWide 29 Polegadas Full HD</h3>
-
-                <img src="https://images.unsplash.com/photo-1618329027137-a520b57c6606?w=500&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8M3x8bW9uaXRvciUyMHVsdHJhd2lkZSUyMGZ1bGwlMjBoZHxlbnwwfHwwfHx8MA%3D%3D"
-                     alt="Monitor UltraWide Full HD">
-
-                <p>
-                    Monitor ideal para produtividade, multitarefa
-                    e experiência imersiva em games.
-                </p>
+                <img src="https://images.unsplash.com/photo-1618329027137-a520b57c6606?w=500&auto=format&fit=crop&q=60" alt="Monitor UltraWide Full HD">
+                <p>Monitor de alta resolução, ideal para aumentar a produtividade e otimizar seu espaço de trabalho.</p>
             </article>
         </section>
 
-        <!-- Seção de Serviços -->
-        <section id="servicos">
-            <h2>Serviços Técnicos</h2>
-
-            <table border="1">
-                <thead>
-                    <tr>
-                        <th>Serviço</th>
-                        <th>Prazo</th>
-                        <th>Preço</th>
-                    </tr>
-                </thead>
-
-                <tbody>
-                    <tr>
-                        <td>Formatação</td>
-                        <td>24 horas</td>
-                        <td>R$ 150,00</td>
-                    </tr>
-
-                    <tr>
-                        <td>Limpeza Completa de Notebook</td>
-                        <td>48 horas</td>
-                        <td>R$ 120,00</td>
-                    </tr>
-
-                    <tr>
-                        <td>Instalação de SSD</td>
-                        <td>2 horas</td>
-                        <td>R$ 80,00</td>
-                    </tr>
-                </tbody>
-            </table>
-        </section>
-
     </main>
-
-    <!-- Rodapé -->
-    <footer>
-        <p>&copy; 2026 DevSetup Equipamentos - Todos os direitos reservados.</p>
-    </footer>
-<!DOCTYPE html>
-<html lang="pt-BR">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Cadastro - DevSetup</title>
-</head>
-<body>
-
-    <!-- Cabeçalho -->
-    <header>
-        <h1>Crie sua Conta na DevSetup</h1>
-
-        <nav>
-            <a href="index.html">Voltar para a Página Inicial</a>
-        </nav>
-    </header>
-
-    <!-- Conteúdo principal -->
-    <main>
-
-        <form action="#" method="post">
-
-            <!-- Nome -->
-            <div>
-                <label for="nome">Nome Completo:</label>
-                <input type="text" id="nome" name="nome">
-            </div>
-
-            <br>
-
-            <!-- E-mail -->
-            <div>
-                <label for="email">E-mail:</label>
-                <input type="email" id="email" name="email">
-            </div>
-
-            <br>
-
-            <!-- Senha -->
-            <div>
-                <label for="senha">Senha:</label>
-                <input type="password" id="senha" name="senha">
-            </div>
-
-            <br>
-
-            <!-- Rádio -->
-            <div>
-                <p>Nível do Cliente:</p>
-
-                <input type="radio" id="comum" name="cliente" value="comum">
-                <label for="comum">Cliente Comum</label>
-
-                <input type="radio" id="empresa" name="cliente" value="empresa">
-                <label for="empresa">Empresa (CNPJ)</label>
-            </div>
-
-            <br>
-
-            <!-- Select -->
-            <div>
-                <label for="interesse">Área de Interesse:</label>
-
-                <select id="interesse" name="interesse">
-                    <option value="hardware">Hardware</option>
-                    <option value="perifericos">Periféricos</option>
-                    <option value="desenvolvimento">Desenvolvimento</option>
-                </select>
-            </div>
-
-            <br>
-
-            <!-- Botão -->
-            <div>
-                <button type="submit">Cadastrar</button>
-            </div>
-
-        </form>
-
-    </main>
-    <!DOCTYPE html>
-<html lang="pt-BR">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Cadastro - DevSetup</title>
-</head>
-<body>
-
-    <!-- Cabeçalho -->
-    <header>
-        <h1>Crie sua Conta na DevSetup</h1>
-
-        <nav>
-            <a href="index.html">Voltar para a Página Inicial</a>
-        </nav>
-    </header>
-
-    <hr>
-
-    <!-- Formulário -->
-    <main>
-        <form action="#" method="post">
-
-            <!-- Nome Completo -->
-            <div>
-                <label for="nome">Nome Completo:</label><br>
-                <input type="text" id="nome" name="nome" required>
-            </div>
-
-            <br>
-
-            <!-- E-mail -->
-            <div>
-                <label for="email">E-mail:</label><br>
-                <input type="email" id="email" name="email" required>
-            </div>
-
-            <br>
-
-            <!-- Senha -->
-            <div>
-                <label for="senha">Senha:</label><br>
-                <input type="password" id="senha" name="senha" required>
-            </div>
-
-            <br>
-
-            <!-- Nível do Cliente -->
-            <div>
-                <p>Nível do Cliente:</p>
-
-                <input type="radio" id="comum" name="nivel_cliente" value="comum" required>
-                <label for="comum">Cliente Comum</label>
-
-                <br>
-
-                <input type="radio" id="empresa" name="nivel_cliente" value="empresa">
-                <label for="empresa">Empresa (CNPJ)</label>
-            </div>
-
-            <br>
-
-            <!-- Área de Interesse -->
-            <div>
-                <label for="interesse">Área de Interesse:</label><br>
-
-                <select id="interesse" name="interesse">
-                    <option value="hardware">Hardware</option>
-                    <option value="perifericos">Periféricos</option>
-                    <option value="desenvolvimento">Desenvolvimento</option>
-                </select>
-            </div>
-
-            <br>
-
-            <!-- Botão de Envio -->
-            <button type="submit">Cadastrar</button>
-
-        </form>
-    </main>
-
-</head>
 </body>
 </html>
